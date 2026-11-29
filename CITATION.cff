@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "PLATEAU KML Roof Envelope Reducer"
+type: software
+version: 1.0.0
+date-released: 2026-11-29
+authors:
+  - family-names: Mehdi
+    given-names: Saqib
+    orcid: "https://orcid.org/0000-0002-1472-8823"
+    affiliation: "Institute of Geodesy and Geoinformatics, Wroclaw University of Environmental and Life Sciences"
+    email: "saqib.mehdi@upwr.edu.pl"
+repository-code: "https://github.com/SaqibMehdi/PLATEAU-KML-Roof-Envelope-Reducer"
+keywords:
+  - PLATEAU
+  - KML
+  - GNSS
+  - ray tracing
+  - urban geometry
+  - MATLAB

@@ -1,0 +1,5 @@
+*.asv
+*.m~
+*_roof_envelopes.kml
+*_roof_envelopes_summary.csv
+*_roof_envelopes_summary.mat
